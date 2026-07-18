@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Christepher C Biju - Full-Stack Developer, ML Engineer & UI/UX Designer. Explore projects, technical skills, and academic achievements.">
+    <meta name="keywords" content="Christepher C Biju, Christepher Biju, Portfolio, Full-Stack Developer, ML Engineer, UI/UX Designer, Resume, Thrissur, Kerala">
+    <meta name="author" content="Christepher C Biju">
+    <meta property="og:title" content="Christepher C Biju | Portfolio">
+    <meta property="og:description" content="Portfolio of Christepher C Biju - Full-Stack Developer, ML Engineer & UI/UX Designer. Featuring active projects showcase, and technical timeline.">
+    <meta property="og:type" content="website">
+    
+    <title>CHRISTEPHER C BIJU | Cyber Portfolio</title>
+    
+    <!-- Google Fonts: Orbitron (Headings), Space Grotesk (Body), JetBrains Mono (Tech/Console) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <!-- Background Interactive Particle Network Canvas -->
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Glowing Cybernetic Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-ring"></div>
+
+    <!-- Scanline / Glitch Overlay for techy atmosphere -->
+    <div class="scanlines"></div>
+
+    <!-- Main Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">//</span> CCB_DEV
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-item">ABOUT</a>
+                <a href="#education" class="nav-item">EDUCATION</a>
+                <a href="#skills" class="nav-item">SKILLS</a>
+                <a href="#internships" class="nav-item">INTERNSHIPS</a>
+                <a href="#projects" class="nav-item">PROJECTS</a>
+                <a href="#contact" class="nav-item">CONTACT</a>
+            </nav>
+            
+            <div class="system-status">
+                <span class="status-indicator animate-pulse"></span>
+                <span class="status-text text-mono">SYS_STATUS: ACTIVE</span>
+            </div>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobile-toggle-btn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Floating HUD Info Panels -->
+    <div class="hud-left text-mono">
+        <div class="hud-item"><span class="hud-label">COORDS:</span> 10.5276° N, 76.2144° E</div>
+        <div class="hud-item"><span class="hud-label">TZ:</span> IST (UTC+5:30)</div>
+    </div>
+    
+    <div class="hud-right text-mono">
+        <div class="hud-item"><span class="hud-label">NET:</span> ESTABLISHED</div>
+        <div class="hud-item" id="hud-clock">00:00:00 UTC</div>
+    </div>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-menu" id="mobile-menu-drawer">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-item">ABOUT</a>
+            <a href="#education" class="mobile-nav-item">EDUCATION</a>
+            <a href="#skills" class="mobile-nav-item">SKILLS</a>
+            <a href="#internships" class="mobile-nav-item">INTERNSHIPS</a>
+            <a href="#projects" class="mobile-nav-item">PROJECTS</a>
+            <a href="#contact" class="mobile-nav-item">CONTACT</a>
+        </nav>
+    </div>
+
+    <main class="main-wrapper">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="cyber-bracket-top"></div>
+                <p class="console-tag text-mono">&gt; INITIALIZING INTRO_SEQUENCE...</p>
+                <h1 class="hero-name glitch-text" data-text="CHRISTEPHER C BIJU">CHRISTEPHER C BIJU</h1>
+                
+                <!-- Typewriter Carousel Area -->
+                <div class="typewriter-container">
+                    <span class="text-mono">&gt; ROLE: </span>
+                    <span class="typewriter-text text-mono" id="typewriter-target">Full-Stack Developer</span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                
+                <p class="hero-summary">
+                    Engineering intelligence and interfaces. Specialized in full-stack engineering, machine learning pipelines, and responsive design integrations.
+                </p>
+                
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary text-mono">
+                        <span class="btn-text">EXPLORE PROJECTS</span>
+                        <span class="btn-glow"></span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary text-mono">
+                        <span class="btn-text">CONTACT SENDER</span>
+                    </a>
+                </div>
+                <div class="cyber-bracket-bottom"></div>
+            </div>
+            
+            <!-- Quick HUD Stats panel -->
+            <div class="hero-hud-panel glass-panel">
+                <div class="panel-header">
+                    <span class="panel-dot"></span>
+                    <span class="panel-dot"></span>
+                    <span class="panel-dot"></span>
+                    <span class="panel-title text-mono">VITAL_METRICS.DAT</span>
+                </div>
+                <div class="panel-body text-mono">
+                    <div class="metric-row">
+                        <span class="metric-label">ACADEMIC_CGPA</span>
+                        <span class="metric-bar"><span class="metric-fill" style="width: 84.9%;"></span></span>
+                        <span class="metric-value">8.49 / 10.0</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="metric-label">INTERNSHIPS</span>
+                        <span class="metric-bar"><span class="metric-fill" style="width: 40%;"></span></span>
+                        <span class="metric-value">3 COMPLETED</span>
+                    </div>
+                    <div class="metric-row">
+                        <span class="metric-label">PROJECT_ARCHIVES</span>
+                        <span class="metric-bar"><span class="metric-fill" style="width: 60%;"></span></span>
+                        <span class="metric-value">4 ACTIVE</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Objective Section -->
+        <section class="section scroll-reveal" id="about">
+            <h2 class="section-title text-mono"><span class="title-accent">// 01 //</span> OBJECTIVE_dossier</h2>
+            
+            <div class="about-container">
+                <div class="grid-card glass-panel flex-row">
+                    <div class="terminal-decor">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="about-text-content">
+                        <p class="cyber-paragraph text-large">
+                            Computer Science undergraduate (CGPA: 8.49) with hands-on experience in full-stack development, machine learning, and UI/UX design. Seeking an internship or entry-level role to apply technical skills in real-world software development.
+                        </p>
+                        <div class="quick-highlights-grid">
+                            <div class="highlight-item glass-panel">
+                                <div class="highlight-title text-mono">FULL-STACK</div>
+                                <div class="highlight-desc">MERN, Next.js, and API design frameworks.</div>
+                            </div>
+                            <div class="highlight-item glass-panel">
+                                <div class="highlight-title text-mono">MACHINE LEARNING</div>
+                                <div class="highlight-desc">YOLO Object Detection, scikit-learn models.</div>
+                            </div>
+                            <div class="highlight-item glass-panel">
+                                <div class="highlight-title text-mono">UI/UX DESIGN</div>
+                                <div class="highlight-desc">Modern interface schemas and layout styling.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section scroll-reveal" id="education">
+            <h2 class="section-title text-mono"><span class="title-accent">// 02 //</span> EDUCATION_protocol</h2>
+            
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- BTech -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date text-mono">2023 – PRESENT</div>
+                        <h3 class="timeline-heading">BTech in Computer Science Engineering</h3>
+                        <p class="timeline-institution text-mono">Mar Baselious Institute of Technology and Science (MBITS)</p>
+                        <p class="timeline-affiliation">APJ Abdul Kalam Technological University</p>
+                        <div class="timeline-badge text-mono">CGPA: 8.49</div>
+                    </div>
+                </div>
+                
+                <!-- Class XII -->
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date text-mono">2022 – 2023</div>
+                        <h3 class="timeline-heading">Class XII — CBSE</h3>
+                        <p class="timeline-institution text-mono">Vimal Jyothy Central School, Thrissur</p>
+                        <div class="timeline-badge text-mono">Result: 84%</div>
+                    </div>
+                </div>
+                
+                <!-- Class X -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date text-mono">2020 – 2021</div>
+                        <h3 class="timeline-heading">Class X — CBSE</h3>
+                        <p class="timeline-institution text-mono">Vimal Jyothy Central School, Thrissur</p>
+                        <div class="timeline-badge text-mono">Result: 97%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Dashboard Section -->
+        <section class="section scroll-reveal" id="skills">
+            <h2 class="section-title text-mono"><span class="title-accent">// 03 //</span> TECH_capabilities</h2>
+            
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skills-card glass-panel">
+                    <div class="skills-card-header text-mono">
+                        <span class="icon">&lt;/&gt;</span> LANGUAGES
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">C</div>
+                        <div class="skill-tag">C++</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">TypeScript</div>
+                        <div class="skill-tag">HTML</div>
+                        <div class="skill-tag">CSS</div>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Tools -->
+                <div class="skills-card glass-panel">
+                    <div class="skills-card-header text-mono">
+                        <span class="icon">[ ]</span> FRAMEWORKS & TOOLS
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">React</div>
+                        <div class="skill-tag">Node.js</div>
+                        <div class="skill-tag">FastAPI</div>
+                        <div class="skill-tag">Next.js</div>
+                        <div class="skill-tag">Git</div>
+                        <div class="skill-tag">GitHub</div>
+                        <div class="skill-tag">Vercel</div>
+                        <div class="skill-tag">Jupyter Notebook</div>
+                    </div>
+                </div>
+
+                <!-- ML / Data -->
+                <div class="skills-card glass-panel">
+                    <div class="skills-card-header text-mono">
+                        <span class="icon">#</span> ML / DATA
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">scikit-learn</div>
+                        <div class="skill-tag">YOLO</div>
+                        <div class="skill-tag">Pandas</div>
+                    </div>
+                </div>
+
+                <!-- Areas of Interest -->
+                <div class="skills-card glass-panel">
+                    <div class="skills-card-header text-mono">
+                        <span class="icon">*</span> AREAS OF INTEREST
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag special">UI/UX Design</div>
+                        <div class="skill-tag special">Full-Stack Development</div>
+                        <div class="skill-tag special">Machine Learning</div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-card glass-panel double-width">
+                    <div class="skills-card-header text-mono">
+                        <span class="icon">~</span> HUMAN_FACTORS
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">Leadership</div>
+                        <div class="skill-tag">English (Fluent)</div>
+                        <div class="skill-tag">Malayalam (Native)</div>
+                        <div class="skill-tag">Team Collaboration</div>
+                        <div class="skill-tag">Critical Thinking</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section class="section scroll-reveal" id="internships">
+            <h2 class="section-title text-mono"><span class="title-accent">// 04 //</span> EXPERIENCE_nodes</h2>
+            
+            <div class="internship-timeline">
+                <!-- GP3 Cloud -->
+                <div class="intern-card glass-panel">
+                    <div class="intern-header">
+                        <div>
+                            <h3 class="intern-role">Python & Machine Learning Intern</h3>
+                            <div class="intern-company text-mono">GP3 Cloud Innovations (OPC) Pvt Ltd</div>
+                        </div>
+                        <div class="intern-meta text-right">
+                            <span class="intern-date text-mono">Dec 2025</span>
+                            <span class="intern-duration text-mono">1 Month</span>
+                        </div>
+                    </div>
+                    <div class="intern-body">
+                        <p>Completed an internship focused on Python programming and Machine Learning project development. Designed core pipelines for data transformations and model operations.</p>
+                    </div>
+                </div>
+
+                <!-- ICT Academy of Kerala -->
+                <div class="intern-card glass-panel">
+                    <div class="intern-header">
+                        <div>
+                            <h3 class="intern-role">Full Stack Development Trainee (MERN Stack)</h3>
+                            <div class="intern-company text-mono">ICT Academy of Kerala</div>
+                        </div>
+                        <div class="intern-meta text-right">
+                            <span class="intern-date text-mono">Jun 2025 – Jul 2025</span>
+                            <span class="intern-duration text-mono">2 Months</span>
+                            <span class="intern-location text-mono">Kottayam, On-site</span>
+                        </div>
+                    </div>
+                    <div class="intern-body">
+                        <p>Completed a Full Stack Development (MERN Stack) internship, gaining hands-on experience in building end-to-end web applications. Integrated frontend systems with MongoDB, Express, and Node servers.</p>
+                    </div>
+                </div>
+
+                <!-- Keltron KSG -->
+                <div class="intern-card glass-panel">
+                    <div class="intern-header">
+                        <div>
+                            <h3 class="intern-role">AI/ML Intern</h3>
+                            <div class="intern-company text-mono">Keltron KSG, Kerala</div>
+                        </div>
+                        <div class="intern-meta text-right">
+                            <span class="intern-date text-mono">Jul 2024</span>
+                            <span class="intern-duration text-mono">1 Week</span>
+                        </div>
+                    </div>
+                    <div class="intern-body">
+                        <p>Attended a 7-day intensive internship focused on Artificial Intelligence and Machine Learning concepts, exploring core model theories and computer vision frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section scroll-reveal" id="projects">
+            <h2 class="section-title text-mono"><span class="title-accent">// 05 //</span> PROJECT_archives</h2>
+            
+            <div class="projects-grid">
+                <!-- HACK4SAFETY -->
+                <div class="project-card glass-panel">
+                    <div class="project-badge text-mono">HACKATHON FINALIST</div>
+                    <div class="project-content">
+                        <h3 class="project-name">HACK4SAFETY</h3>
+                        <p class="project-desc">Road-safety AI suite with YOLO object detection for real-time hazard identification, warning, and analytics.</p>
+                        
+                        <div class="project-spec text-mono">
+                            <div class="spec-row"><span class="spec-label">TECH:</span> <span class="spec-val">YOLO, Python, Computer Vision, AI/ML</span></div>
+                            <div class="spec-row"><span class="spec-label">TYPE:</span> <span class="spec-val">AI Safety Suite</span></div>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="text-mono code-link">SYS_LOG: ARCHIVED</span>
+                    </div>
+                </div>
+
+                <!-- KARNAK'26 -->
+                <div class="project-card glass-panel">
+                    <div class="project-badge text-mono live-badge">LIVE PLATFORM</div>
+                    <div class="project-content">
+                        <h3 class="project-name">KARNAK'26</h3>
+                        <p class="project-desc">Official college fest platform supporting registrations and analytics for 500+ participants, with high-availability systems.</p>
+                        
+                        <div class="project-spec text-mono">
+                            <div class="spec-row"><span class="spec-label">TECH:</span> <span class="spec-val">Next.js, TypeScript, Vercel, React</span></div>
+                            <div class="spec-row"><span class="spec-label">TYPE:</span> <span class="spec-val">Web Platform</span></div>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="text-mono code-link">SYS_LOG: DEPLOYED</span>
+                    </div>
+                </div>
+
+                <!-- Popcornpix -->
+                <div class="project-card glass-panel">
+                    <div class="project-badge text-mono">ML APP</div>
+                    <div class="project-content">
+                        <h3 class="project-name">Popcornpix</h3>
+                        <p class="project-desc">ML-powered movie recommendation app utilizing custom collaborative and content-based scikit-learn models to surface films.</p>
+                        
+                        <div class="project-spec text-mono">
+                            <div class="spec-row"><span class="spec-label">TECH:</span> <span class="spec-val">scikit-learn, Python, ML, React</span></div>
+                            <div class="spec-row"><span class="spec-label">TYPE:</span> <span class="spec-val">Recommendation Engine</span></div>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="text-mono code-link">SYS_LOG: ACTIVE</span>
+                    </div>
+                </div>
+
+                <!-- Decision Tree Classifier API -->
+                <div class="project-card glass-panel">
+                    <div class="project-badge text-mono">REST API</div>
+                    <div class="project-content">
+                        <h3 class="project-name">Decision Tree Classifier API</h3>
+                        <p class="project-desc">Production-ready Decision Tree Classifier REST API, providing scalable predictions with custom documentation and test suites.</p>
+                        
+                        <div class="project-spec text-mono">
+                            <div class="spec-row"><span class="spec-label">TECH:</span> <span class="spec-val">FastAPI, scikit-learn, Python, REST</span></div>
+                            <div class="spec-row"><span class="spec-label">TYPE:</span> <span class="spec-val">Machine Learning Service</span></div>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="text-mono code-link">SYS_LOG: DEPLOYED</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section scroll-reveal" id="contact">
+            <h2 class="section-title text-mono"><span class="title-accent">// 06 //</span> COMM_channels</h2>
+            
+            <div class="contact-grid">
+                <!-- Direct Details Card -->
+                <div class="contact-card glass-panel">
+                    <div class="contact-card-header text-mono">// DIRECT_CONTACT</div>
+                    
+                    <ul class="contact-details text-mono">
+                        <li>
+                            <span class="contact-label">EMAIL:</span>
+                            <a href="mailto:christepherbiju@gmail.com" class="contact-val hover-link">christepherbiju@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">PHONE:</span>
+                            <a href="tel:+919821057348" class="contact-val hover-link">+91 98210 57348</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">LOC:</span>
+                            <span class="contact-val">Thrissur, Kerala, India</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Digital Nodes (Socials) -->
+                <div class="contact-card glass-panel">
+                    <div class="contact-card-header text-mono">// DIGITAL_NODES</div>
+                    
+                    <ul class="contact-details text-mono">
+                        <li>
+                            <span class="contact-label">GITHUB:</span>
+                            <a href="https://github.com/ChristepherCBiju" target="_blank" rel="noopener noreferrer" class="contact-val hover-link">github.com/ChristepherCBiju</a>
+                        </li>
+                        <li>
+                            <span class="contact-label">LINKEDIN:</span>
+                            <a href="https://linkedin.com/in/christepher-c-biju-b89066291" target="_blank" rel="noopener noreferrer" class="contact-val hover-link">linkedin.com/in/christepher-c-biju</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Dynamic contact form widget -->
+            <div class="contact-form-container glass-panel">
+                <div class="panel-header">
+                    <span class="panel-title text-mono">SECURE_TRANSMISSION.SH</span>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="sender-name" class="text-mono">SENDER_NAME:</label>
+                            <input type="text" id="sender-name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-email" class="text-mono">SENDER_EMAIL:</label>
+                            <input type="email" id="sender-email" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message-body" class="text-mono">MESSAGE_BODY:</label>
+                        <textarea id="message-body" required rows="5" placeholder="System transmission details..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary text-mono" id="form-submit-btn">
+                        <span class="btn-text">TRANSMIT_MESSAGE</span>
+                        <span class="btn-glow"></span>
+                    </button>
+                    <div class="form-status text-mono" id="form-status-msg"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer text-mono">
+        <p class="copyright">&copy; 2026 CHRISTEPHER C BIJU. ALL SYSTEMS OPERATIONAL.</p>
+        <p class="tagline">DESIGNED FOR FUTURISTIC INTERFACES // VER 1.0.4</p>
+    </footer>
+
+    <script type="module" src="/src/script.js"></script>
+</body>
+</html>
